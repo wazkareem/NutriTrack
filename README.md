@@ -21,7 +21,7 @@ SELECTED COURSE TOPICS
 RUN INSTRUCTIONS
 ----------------
 * Use a C++11 or newer compiler. In a terminal in this folder:
-g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o nutritrack
+g++ -std=c++11 -Wall -Wextra -pedantic projectcode.cpp -o nutritrack
 ./nutritrack
 
 * cpp.sh & run code manually
@@ -37,7 +37,7 @@ Weekly status is GREEN when intake is between maintenance minus 2,000 and mainte
 
 EXAMPLE WORKFLOW
 ----------------
-Use fictional data: 185 lb, 70 inches, 19 years, male equation (1), active (3). Log a day with menu option 1, enter 2900 calories and 140 g protein, view report (3), save and exit (5). Reopen to verify the entry remains. Saving and reloading on the current local setup still needs verification. See TESTS.md and the sample transcripts for actual test evidence.
+Use fictional data: 185 lb, 70 inches, 19 years, male equation (1), active (3). Log a day with menu option 1, enter 2900 calories and 140 g protein, view report (3), save and exit (5). Reopen to verify the entry remains. Saving and reloading on the current local setup still needs verification. See TESTS.txt and the sample transcripts for actual test evidence.
 
 LIMITATIONS
 -----------
