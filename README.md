@@ -20,12 +20,14 @@ SELECTED COURSE TOPICS
 
 RUN INSTRUCTIONS
 ----------------
-Use a C++11 or newer compiler. In a terminal in this folder:
-
+* Use a C++11 or newer compiler. In a terminal in this folder:
 g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o nutritrack
 ./nutritrack
 
-Or use cpp.sh
+* cpp.sh & run code manually
+
+* [Press this to use the website version](https://wazkareem.github.io/NutriTrack/)
+
 
 CALCULATIONS
 ------------
